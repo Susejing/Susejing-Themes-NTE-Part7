@@ -1,0 +1,21 @@
+{
+  "id": "susejing-nte-clean-part7",
+  "name": "Susejing NTE Clean Part 7",
+  "version": "1.0.0",
+  "apiVersion": 26,
+  "entry": "plugin.js",
+  "description": "Temas Neverness to Everness (solo imágenes correctas) - Part 7 (final). Colores elegantes por personaje.",
+  "author": "Susejing",
+  "homepage": "https://github.com/Susejing/Susejing-Themes-NTE",
+  "hosts": [],
+  "categories": ["themes"],
+  "capabilities": ["screen"],
+  "screen": {"label": "NTE Clean 7", "labelEn": "NTE Clean 7", "icon": "palette", "menuOpens": "screen", "opensFrom": ["menu", "settings"]},
+  "appThemes": [
+    {"id": "nte-c049", "name": {"es": "NTE • Final Tomato", "en": "NTE • Final Tomato"}, "colors": {"accent": "#DC2626", "onAccent": "#FFFFFF", "background": "#0C0404", "surface": "#1A0A0A", "surfaceHigh": "#2A1212", "railPanel": "#100606", "textPrimary": "#FEE2E2", "textSecondary": "#FCA5A5", "focus": "#EF4444", "onFocus": "#1A0505", "outline": "#7F1D1D", "border": "#991B1B"}, "background": {"image": {"asset": "nte-c049", "fit": "top", "dim": 0.56}}, "assets": [{"id": "nte-c049", "path": "049.webp", "sha256": "d66dcdbd7852e479b8f3e1cfef49075d26a3f726539384ef402fb198daf26ada", "bytes": 123206}], "adjustable": {"background": true}},
+    {"id": "nte-c050", "name": {"es": "NTE • Final Scarlet", "en": "NTE • Final Scarlet"}, "colors": {"accent": "#E11D48", "onAccent": "#FFFFFF", "background": "#0A0406", "surface": "#160A0E", "surfaceHigh": "#241218", "railPanel": "#0C0608", "textPrimary": "#FFE8EC", "textSecondary": "#C49AA0", "focus": "#FB7185", "onFocus": "#1A0508", "outline": "#4A1520", "border": "#6B1F30"}, "background": {"image": {"asset": "nte-c050", "fit": "top", "dim": 0.55}}, "assets": [{"id": "nte-c050", "path": "050.webp", "sha256": "34b06fffb67494e48a4f5eaf08b5af2914a144760c43bf9a1fd07584b228b68e", "bytes": 180040}], "adjustable": {"background": true}},
+    {"id": "nte-c051", "name": {"es": "NTE • Final Violet", "en": "NTE • Final Violet"}, "colors": {"accent": "#A855F7", "onAccent": "#1A0A20", "background": "#0A0610", "surface": "#160C1C", "surfaceHigh": "#241428", "railPanel": "#0C0814", "textPrimary": "#F3E8FF", "textSecondary": "#D8B4FE", "focus": "#C084FC", "onFocus": "#1A0A20", "outline": "#4C1D95", "border": "#6B21A8"}, "background": {"image": {"asset": "nte-c051", "fit": "top", "dim": 0.53}}, "assets": [{"id": "nte-c051", "path": "051.webp", "sha256": "1c8dd2c200f4d4c4d1be3eac33477cf13863e5eff3b306d0406cd2e2686d51a3", "bytes": 118794}], "adjustable": {"background": true}},
+    {"id": "nte-c052", "name": {"es": "NTE • Final Pink", "en": "NTE • Final Pink"}, "colors": {"accent": "#EC4899", "onAccent": "#1A0A12", "background": "#0F0810", "surface": "#1A1018", "surfaceHigh": "#2A1824", "railPanel": "#120A12", "textPrimary": "#FDF2F8", "textSecondary": "#F9A8D4", "focus": "#F472B6", "onFocus": "#1A0A12", "outline": "#9D174D", "border": "#BE185D"}, "background": {"image": {"asset": "nte-c052", "fit": "top", "dim": 0.51}}, "assets": [{"id": "nte-c052", "path": "052.webp", "sha256": "0fae173ab845be087ea09681e7bd752ba7cba6439822a5b62a3d6e52ee7b3754", "bytes": 141104}], "adjustable": {"background": true}},
+    {"id": "nte-c053", "name": {"es": "NTE • Final Azure", "en": "NTE • Final Azure"}, "colors": {"accent": "#0EA5E9", "onAccent": "#041018", "background": "#040A12", "surface": "#0C1520", "surfaceHigh": "#1A2430", "railPanel": "#060E16", "textPrimary": "#E0F2FE", "textSecondary": "#7DD3FC", "focus": "#38BDF8", "onFocus": "#041018", "outline": "#1E3A5F", "border": "#0C4A6E"}, "background": {"image": {"asset": "nte-c053", "fit": "top", "dim": 0.51}}, "assets": [{"id": "nte-c053", "path": "053.webp", "sha256": "7c9021d4ba490a481ded2892d16d3278d408cee33863f2d24dc7bbb991465f4a", "bytes": 101980}], "adjustable": {"background": true}}
+  ]
+}
