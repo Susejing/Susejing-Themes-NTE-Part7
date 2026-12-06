@@ -1,14 +1,16 @@
 {
   "id": "susejing-nte-clean-part7",
   "name": "Susejing NTE Clean Part 7",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
   "description": "Temas Neverness to Everness (solo imágenes correctas) - Part 7. Colores oscuros y elegantes por personaje. Logo NTE.",
   "author": "Susejing",
   "homepage": "https://github.com/Susejing/Susejing-Themes-NTE-Part7",
-  "hosts": [],
+  "hosts": [
+    "raw.githubusercontent.com"
+  ],
   "categories": [
     "themes"
   ],
